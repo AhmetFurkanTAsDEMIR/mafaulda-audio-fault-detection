@@ -107,3 +107,10 @@ python src/train.py --model all
 python src/compare_models.py
 python tests/test_pipeline.py
 ```
+
+---
+
+## Rapor ve Sunum
+
+- **Teknik Rapor:** [PDF](outputs/BIL485_Derin_Ogrenme_Proje_Raporu.pdf) | [Word (.docx)](outputs/BIL485_Derin_Ogrenme_Proje_Raporu.docx)
+- **Sunum:** [PDF](outputs/BIL485_Derin_Ogrenme_Sunumu.pdf) | [PowerPoint (.pptx)](outputs/BIL485_Derin_Ogrenme_Sunumu.pptx)
