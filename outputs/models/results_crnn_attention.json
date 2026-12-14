@@ -1,0 +1,98 @@
+{
+  "model_name": "crnn_attention",
+  "params": 332262,
+  "epochs_ran": 28,
+  "train_sec": 1206.6,
+  "window_test": {
+    "accuracy": 0.9549488054607509,
+    "macro_f1": 0.9228984410659126,
+    "weighted_f1": 0.9549913540139934,
+    "roc_auc": 0.9986173815113336
+  },
+  "file_test": {
+    "accuracy": 0.962457337883959,
+    "macro_f1": 0.9307710263592618,
+    "weighted_f1": 0.9622462794516599,
+    "roc_auc": 0.9992406707565505
+  },
+  "misclassified_count": 11,
+  "misclassified_files": [
+    {
+      "file_id": "rec_0049",
+      "true_class": "horizontal-misalignment",
+      "pred_class": "imbalance",
+      "pred_conf": 0.775,
+      "true_prob": 0.1783
+    },
+    {
+      "file_id": "rec_0050",
+      "true_class": "horizontal-misalignment",
+      "pred_class": "imbalance",
+      "pred_conf": 0.5111,
+      "true_prob": 0.4784
+    },
+    {
+      "file_id": "rec_0071",
+      "true_class": "horizontal-misalignment",
+      "pred_class": "imbalance",
+      "pred_conf": 0.9846,
+      "true_prob": 0.0154
+    },
+    {
+      "file_id": "rec_0088",
+      "true_class": "horizontal-misalignment",
+      "pred_class": "imbalance",
+      "pred_conf": 0.5486,
+      "true_prob": 0.4514
+    },
+    {
+      "file_id": "rec_0089",
+      "true_class": "horizontal-misalignment",
+      "pred_class": "imbalance",
+      "pred_conf": 0.6015,
+      "true_prob": 0.3985
+    },
+    {
+      "file_id": "rec_0099",
+      "true_class": "horizontal-misalignment",
+      "pred_class": "overhang",
+      "pred_conf": 0.5127,
+      "true_prob": 0.2293
+    },
+    {
+      "file_id": "rec_0110",
+      "true_class": "horizontal-misalignment",
+      "pred_class": "imbalance",
+      "pred_conf": 0.9666,
+      "true_prob": 0.0326
+    },
+    {
+      "file_id": "rec_0200",
+      "true_class": "imbalance",
+      "pred_class": "normal",
+      "pred_conf": 0.571,
+      "true_prob": 0.429
+    },
+    {
+      "file_id": "rec_0481",
+      "true_class": "imbalance",
+      "pred_class": "normal",
+      "pred_conf": 0.5151,
+      "true_prob": 0.4849
+    },
+    {
+      "file_id": "rec_0579",
+      "true_class": "overhang",
+      "pred_class": "underhang",
+      "pred_conf": 0.7184,
+      "true_prob": 0.2813
+    },
+    {
+      "file_id": "rec_1281",
+      "true_class": "underhang",
+      "pred_class": "normal",
+      "pred_conf": 0.5221,
+      "true_prob": 0.4766
+    }
+  ]
+}

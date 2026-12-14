@@ -1,0 +1,140 @@
+{
+  "model_name": "cnn2d",
+  "params": 249958,
+  "epochs_ran": 28,
+  "train_sec": 1135.0,
+  "window_test": {
+    "accuracy": 0.9419795221843004,
+    "macro_f1": 0.8947829274214237,
+    "weighted_f1": 0.9425595421028721,
+    "roc_auc": 0.9962238024709498
+  },
+  "file_test": {
+    "accuracy": 0.9419795221843004,
+    "macro_f1": 0.8965136229216716,
+    "weighted_f1": 0.9419383579434208,
+    "roc_auc": 0.9972077842243198
+  },
+  "misclassified_count": 17,
+  "misclassified_files": [
+    {
+      "file_id": "rec_0048",
+      "true_class": "horizontal-misalignment",
+      "pred_class": "imbalance",
+      "pred_conf": 0.7401,
+      "true_prob": 0.139
+    },
+    {
+      "file_id": "rec_0049",
+      "true_class": "horizontal-misalignment",
+      "pred_class": "imbalance",
+      "pred_conf": 0.7656,
+      "true_prob": 0.0001
+    },
+    {
+      "file_id": "rec_0050",
+      "true_class": "horizontal-misalignment",
+      "pred_class": "imbalance",
+      "pred_conf": 0.7078,
+      "true_prob": 0.2664
+    },
+    {
+      "file_id": "rec_0071",
+      "true_class": "horizontal-misalignment",
+      "pred_class": "imbalance",
+      "pred_conf": 0.8106,
+      "true_prob": 0.1569
+    },
+    {
+      "file_id": "rec_0088",
+      "true_class": "horizontal-misalignment",
+      "pred_class": "imbalance",
+      "pred_conf": 0.6117,
+      "true_prob": 0.3881
+    },
+    {
+      "file_id": "rec_0091",
+      "true_class": "horizontal-misalignment",
+      "pred_class": "imbalance",
+      "pred_conf": 0.9845,
+      "true_prob": 0.0122
+    },
+    {
+      "file_id": "rec_0099",
+      "true_class": "horizontal-misalignment",
+      "pred_class": "overhang",
+      "pred_conf": 0.6,
+      "true_prob": 0.065
+    },
+    {
+      "file_id": "rec_0110",
+      "true_class": "horizontal-misalignment",
+      "pred_class": "imbalance",
+      "pred_conf": 0.7931,
+      "true_prob": 0.2068
+    },
+    {
+      "file_id": "rec_0130",
+      "true_class": "horizontal-misalignment",
+      "pred_class": "imbalance",
+      "pred_conf": 0.6905,
+      "true_prob": 0.3047
+    },
+    {
+      "file_id": "rec_0198",
+      "true_class": "imbalance",
+      "pred_class": "normal",
+      "pred_conf": 0.583,
+      "true_prob": 0.417
+    },
+    {
+      "file_id": "rec_0235",
+      "true_class": "imbalance",
+      "pred_class": "normal",
+      "pred_conf": 0.9211,
+      "true_prob": 0.0789
+    },
+    {
+      "file_id": "rec_0293",
+      "true_class": "imbalance",
+      "pred_class": "normal",
+      "pred_conf": 0.6021,
+      "true_prob": 0.3979
+    },
+    {
+      "file_id": "rec_0388",
+      "true_class": "imbalance",
+      "pred_class": "underhang",
+      "pred_conf": 0.611,
+      "true_prob": 0.3852
+    },
+    {
+      "file_id": "rec_0520",
+      "true_class": "imbalance",
+      "pred_class": "normal",
+      "pred_conf": 0.9979,
+      "true_prob": 0.0021
+    },
+    {
+      "file_id": "rec_0524",
+      "true_class": "imbalance",
+      "pred_class": "normal",
+      "pred_conf": 0.5176,
+      "true_prob": 0.4823
+    },
+    {
+      "file_id": "rec_1146",
+      "true_class": "underhang",
+      "pred_class": "overhang",
+      "pred_conf": 0.6922,
+      "true_prob": 0.2833
+    },
+    {
+      "file_id": "rec_1234",
+      "true_class": "underhang",
+      "pred_class": "overhang",
+      "pred_conf": 0.6867,
+      "true_prob": 0.3094
+    }
+  ]
+}

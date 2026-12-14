@@ -1,0 +1,27 @@
+[
+  {
+    "test": "1. Veri Sızıntısı Testi",
+    "output": "Ortak dosya = 0 (Train:1365, Val:293, Test:293)",
+    "status": "GEÇTİ"
+  },
+  {
+    "test": "2. MAD Temizliği & Genlik Testi",
+    "output": "169 sıçramalı dosyadan 10 örnek kontrol edildi; maks genlik = 0.9500, NaN/Inf = 0",
+    "status": "GEÇTİ"
+  },
+  {
+    "test": "3. Spektrogram Boyut & NaN Testi",
+    "output": "Boyut = (64, 94), Train:7785, Val:1465, Test:1465, NaN/Inf = 0",
+    "status": "GEÇTİ"
+  },
+  {
+    "test": "4. Model Yükleme & Softmax Testi",
+    "output": "Maks olasılık sapması = 1.19e-07 | 5-sn çıkarım: CNN=193.6ms, CRNN=370.3ms",
+    "status": "GEÇTİ"
+  },
+  {
+    "test": "5. Tekrarlanabilirlik Testi",
+    "output": "İki koşum arası maks fark = 0.00e+00 (birebir tutarlı)",
+    "status": "GEÇTİ"
+  }
+]

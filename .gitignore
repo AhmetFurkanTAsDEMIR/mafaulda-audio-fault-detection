@@ -1,0 +1,17 @@
+# Python & IDE
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+
+# Büyük ham/işlenmiş ses verileri (GitHub boyut sınırı nedeniyle hariç tutulur)
+data/audio/
+data/processed/*.npy
+*.zip
+
+# Not: data/metadata.csv, data/processed/splits.csv ve data/processed/norm_stats.json
+# tekrar üretilebilirlik ve canlı demo için repoda tutulur.

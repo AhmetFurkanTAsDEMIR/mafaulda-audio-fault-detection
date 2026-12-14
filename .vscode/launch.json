@@ -1,0 +1,21 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Streamlit Canlı Demo (Tarayıcı)",
+            "type": "debugpy",
+            "request": "launch",
+            "module": "streamlit",
+            "args": ["run", "${workspaceFolder}/app.py"],
+            "console": "integratedTerminal"
+        },
+        {
+            "name": "Model Eğitimi (2D-CNN + CRNN)",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/src/train.py",
+            "args": ["--model", "all"],
+            "console": "integratedTerminal"
+        }
+    ]
+}
