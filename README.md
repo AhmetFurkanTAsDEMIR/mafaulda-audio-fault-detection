@@ -1,19 +1,15 @@
 # Motor ve Mekanik Seslerden Derin Öğrenme ile Arıza Tespiti
 
-**İstanbul Medeniyet Üniversitesi — Bilgisayar Mühendisliği Bölümü**  
-**BIL458 Derin Öğrenme Dersi Dönem Projesi** · Aralık 2026  
-**Ders Sorumlusu:** Dr. Öğr. Üyesi İshak DÖLEK
-
 Dönen makinelerden **yalnızca tek bir mikrofonun ses kaydı** kullanılarak 6 farklı mekanik çalışma ve arıza durumunu sınıflandıran uçtan uca derin öğrenme projesi (**2D-CNN** ve **CRNN + Attention** mimarilerinin karşılaştırılması) ve canlı **Streamlit** demo uygulaması.
 
 ---
 
 ## Ekip ve Görev Dağılımı
 
-| Öğrenci No | Ad Soyad | GitHub | Proje İçi Görevler |
-| :---: | :--- | :--- | :--- |
-| `24120205023` | **Ahmet Furkan TAŞDEMİR** | [@AhmetFurkanTAsDEMIR](https://github.com/AhmetFurkanTAsDEMIR) | Veri ön işleme ve temizleme, derin öğrenme model eğitimi, doğrulama testleri, teknik rapor |
-| `24120205037` | **Canan VERGİLİ** | [@cananvergili](https://github.com/cananvergili) | Literatür taraması, canlı demo arayüzü (Streamlit), sunum hazırlama |
+| Ad Soyad | GitHub | Proje İçi Görevler |
+| :--- | :--- | :--- |
+| **Ahmet Furkan TAŞDEMİR** | [@AhmetFurkanTAsDEMIR](https://github.com/AhmetFurkanTAsDEMIR) | Veri ön işleme ve temizleme, derin öğrenme model eğitimi, doğrulama testleri |
+| **Canan VERGİLİ** | [@cananvergili](https://github.com/cananvergili) | Literatür taraması, canlı demo arayüzü (Streamlit) |
 
 ---
 
@@ -78,16 +74,11 @@ mafaulda-audio-fault-detection/
 │   ├── prepare_dataset.py             # Dosya bazlı split ve pencereleme
 │   ├── models.py                      # 2D-CNN ve CRNN + Attention mimarileri
 │   ├── train.py                       # Model eğitimi, eğriler ve karmaşıklık matrisi
-│   ├── compare_models.py              # İki modelin karşılaştırma tablosu ve grafiği
-│   ├── prepare_report_figures.py      # Rapor ve sunum için birleşik görseller
-│   ├── build_report.py                # Teknik rapor (.docx) üretim betiği
-│   └── build_slides.py                # 10 slaytlık sunum (.pptx) üretim betiği
+│   └── compare_models.py              # İki modelin karşılaştırma tablosu ve grafiği
 ├── tests/
 │   └── test_pipeline.py               # Veri sızıntısı ve doğrulama birim testleri (5/5)
 └── outputs/
-    ├── BIL458_Derin_Ogrenme_Proje_Raporu.pdf
-    ├── BIL458_Derin_Ogrenme_Sunumu.pdf
-    ├── figures/                       # Rapor, sunum ve arayüz görselleri
+    ├── figures/                       # Eğitim, değerlendirme ve arayüz görselleri
     └── models/                        # Eğitilmiş .keras modelleri ve JSON metrikleri
 ```
 
@@ -116,10 +107,3 @@ python src/train.py --model all
 python src/compare_models.py
 python tests/test_pipeline.py
 ```
-
----
-
-## Rapor ve Sunum Dosyaları
-
-- **Teknik Rapor:** [BIL458_Derin_Ogrenme_Proje_Raporu.pdf](outputs/BIL458_Derin_Ogrenme_Proje_Raporu.pdf) ([.docx](outputs/BIL458_Derin_Ogrenme_Proje_Raporu.docx))
-- **10 Slaytlık Sunum:** [BIL458_Derin_Ogrenme_Sunumu.pdf](outputs/BIL458_Derin_Ogrenme_Sunumu.pdf) ([.pptx](outputs/BIL458_Derin_Ogrenme_Sunumu.pptx))
