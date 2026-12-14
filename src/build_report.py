@@ -524,7 +524,7 @@ def main() -> None:
     add_h2(doc, "3.3. Temel Python Kodları")
     add_body(
         doc,
-        "Aşağıda projede yazılan Log-Mel spektrogram çıkarım fonksiyonu ile önerilen CRNN + Attention modelinin ana Keras kodları yer almaktadır.",
+        "Aşağıda projede yazılan Log-Mel spektrogram çıkarım fonksiyonu ile önerilen CRNN + Attention modelinin ana Keras kodları yer almaktadır. Projenin tüm kaynak kodları, eğitilmiş modelleri ve testleri GitHub deposunda (https://github.com/AhmetFurkanTAsDEMIR/mafaulda-audio-fault-detection) paylaşılmıştır.",
     )
     code_1 = """
 # 1) Sensör sıçrama temizliği (src/extract_audio.py)
@@ -709,6 +709,11 @@ def build_crnn_attention(input_shape=(64, 94, 1), num_classes=6):
     add_bullet(doc, "10 Sınıflı Rulman Ayrımı: ", "İç ve dış rulman arızalarının bilya, kafes ve dış bilezik olarak daha detaylı sınıflandırılması.")
     add_bullet(doc, "Gürültülü Ortam Testleri: ", "Seslere gerçek fabrika gürültüsü eklenerek modelin gürültüye dayanıklılığının artırılması.")
     add_bullet(doc, "Gerçek Zamanlı Mikrofon Akışı: ", "Hafif olan modelin (~332 bin parametre) Raspberry Pi gibi küçük bir kartta canlı mikrofonla çalıştırılması.")
+    add_body(
+        doc,
+        "Proje Deposu (GitHub): Tüm kaynak kodlar, eğitilmiş .keras modelleri, otomatik testler ve Streamlit demo uygulaması https://github.com/AhmetFurkanTAsDEMIR/mafaulda-audio-fault-detection adresinde yer almaktadır.",
+        space_after=4,
+    )
 
     # --- 8. KAYNAKÇA ---
     add_h1(doc, "8. KAYNAKÇA")

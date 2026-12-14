@@ -659,11 +659,37 @@ def main():
         ],
         size=12.0, space_after=7, line_spacing=1.18,
     )
-    add_textbox(
-        s10, 6.88, 3.96, 5.90, 0.50,
-        "GitHub: github.com/AhmetFurkanTAsDEMIR/mafaulda-audio-fault-detection\nCanlı Demo Komutu: streamlit run app.py",
-        size=10.5, bold=True, color=BLUE, line_spacing=1.22,
-    )
+    tb_link = s10.shapes.add_textbox(Inches(6.88), Inches(3.92), Inches(5.90), Inches(0.56))
+    tf_link = tb_link.text_frame
+    tf_link.word_wrap = True
+    tf_link.margin_left = Inches(0.03)
+    tf_link.margin_right = Inches(0.03)
+    tf_link.margin_top = Inches(0.02)
+    tf_link.margin_bottom = Inches(0.02)
+    p1 = tf_link.paragraphs[0]
+    p1.line_spacing = 1.22
+    r_lbl = p1.add_run()
+    r_lbl.text = "GitHub: "
+    r_lbl.font.name = FONT
+    r_lbl.font.size = Pt(10.0)
+    r_lbl.font.bold = True
+    r_lbl.font.color.rgb = DARK
+    r_url = p1.add_run()
+    r_url.text = "https://github.com/AhmetFurkanTAsDEMIR/mafaulda-audio-fault-detection"
+    r_url.font.name = FONT
+    r_url.font.size = Pt(9.8)
+    r_url.font.bold = True
+    r_url.font.color.rgb = BLUE
+    r_url.hyperlink.address = "https://github.com/AhmetFurkanTAsDEMIR/mafaulda-audio-fault-detection"
+
+    p2 = tf_link.add_paragraph()
+    p2.line_spacing = 1.22
+    r_cmd = p2.add_run()
+    r_cmd.text = "Canlı Demo Komutu: streamlit run app.py"
+    r_cmd.font.name = FONT
+    r_cmd.font.size = Pt(10.5)
+    r_cmd.font.bold = True
+    r_cmd.font.color.rgb = BLUE
 
     # İnce mavi yatay çizgi + Kaynakça (MAT353 Slayt 10 stili)
     add_line(s10, 0.55, 4.62, 12.23, 0.025, color=BLUE_LINE)
