@@ -1,6 +1,6 @@
 """
 İstanbul Medeniyet Üniversitesi - Bilgisayar Mühendisliği Bölümü
-BIL458 Derin Öğrenme Dersi Dönem Projesi — 10 Slaytlık Sunum (.pptx)
+BIL485 Derin Öğrenme Dersi Dönem Projesi — 10 Slaytlık Sunum (.pptx)
 
 Tasarım: Minimalist beyaz zeminli akademik sunum (MAT353 stili).
 İçerik:  Sunum sırasında ezber gerektirmeden rahatça okunabilecek,
@@ -31,7 +31,7 @@ from pptx.util import Inches, Pt
 from config import FIGURES_DIR, MODELS_DIR, OUTPUTS_DIR
 
 
-PPTX_PATH = OUTPUTS_DIR / "BIL458_Derin_Ogrenme_Sunumu.pptx"
+PPTX_PATH = OUTPUTS_DIR / "BIL485_Derin_Ogrenme_Sunumu.pptx"
 
 # MAT353 Minimalist Akademik Renk Paleti (Beyaz Zemin + Akademik Mavi)
 WHITE = RGBColor(0xFF, 0xFF, 0xFF)
@@ -279,7 +279,7 @@ def main():
     )
     add_textbox(
         s1, 0.8, 2.12, 11.73, 0.34,
-        "BIL458 DERİN ÖĞRENME DERSİ DÖNEM PROJESİ",
+        "BIL485 DERİN ÖĞRENME DERSİ DÖNEM PROJESİ",
         size=13, bold=True, color=BLUE, align=PP_ALIGN.CENTER,
     )
     add_textbox(

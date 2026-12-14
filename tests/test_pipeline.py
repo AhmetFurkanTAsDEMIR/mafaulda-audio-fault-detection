@@ -1,5 +1,5 @@
 """
-BIL458 Derin Öğrenme Projesi — Otomatik Doğrulama ve Veri Sızıntısı Birim Testleri
+BIL485 Derin Öğrenme Projesi — Otomatik Doğrulama ve Veri Sızıntısı Birim Testleri
 Çalıştırma:
     python tests/test_pipeline.py
 """

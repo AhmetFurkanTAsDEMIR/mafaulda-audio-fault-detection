@@ -1,6 +1,6 @@
 """
 İstanbul Medeniyet Üniversitesi - Bilgisayar Mühendisliği Bölümü
-BIL458 Derin Öğrenme Dersi Dönem Projesi Raporu (.docx)
+BIL485 Derin Öğrenme Dersi Dönem Projesi Raporu (.docx)
 Sade, anlaşılır 3. sınıf Bilgisayar Mühendisliği öğrencisi üslubu + MAT353 tasarımı.
 """
 
@@ -21,7 +21,7 @@ from docx.shared import Cm, Inches, Pt
 from config import CLASS_6_NAMES, FIGURES_DIR, METADATA_PATH, MODELS_DIR, OUTPUTS_DIR, PROCESSED_DIR
 
 
-REPORT_PATH = OUTPUTS_DIR / "BIL458_Derin_Ogrenme_Proje_Raporu.docx"
+REPORT_PATH = OUTPUTS_DIR / "BIL485_Derin_Ogrenme_Proje_Raporu.docx"
 FONT_NAME = "Times New Roman"
 
 
@@ -352,7 +352,7 @@ def main() -> None:
 
     cover_p("MÜHENDİSLİK VE DOĞA BİLİMLERİ FAKÜLTESİ", 12, bold=True, sb=4, sa=6)
     cover_p("BİLGİSAYAR MÜHENDİSLİĞİ BÖLÜMÜ", 12, bold=True, sb=0, sa=34)
-    cover_p("BIL458 DERİN ÖĞRENME DERSİ DÖNEM PROJESİ", 12, bold=True, sb=4, sa=28)
+    cover_p("BIL485 DERİN ÖĞRENME DERSİ DÖNEM PROJESİ", 12, bold=True, sb=4, sa=28)
     cover_p("Motor ve Mekanik Seslerden Derin Öğrenme ile Arıza Tespiti:", 13.5, bold=True, sb=0, sa=4)
     cover_p("2D-CNN ve CRNN + Attention Mimarilerinin Karşılaştırılması", 13.5, bold=True, sb=0, sa=46)
     cover_p("24120205023, Ahmet Furkan TAŞDEMİR", 11, bold=False, sb=0, sa=6)
